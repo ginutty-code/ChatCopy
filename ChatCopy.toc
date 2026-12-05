@@ -1,4 +1,4 @@
-## Interface: 120105, 120107
+## Interface: 120107
 ## Category: Chat & Communication
 ## Title: Chat Copy
 ## Notes: Allows copying all visible chat content
