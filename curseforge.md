@@ -39,6 +39,10 @@ ElvUI users: ElvUI has its own built-in chat copy feature that works better with
 
 ## Changelog
 
+### 1.3.1
+
+- The loading message is now sent through print(), so chat filter addons can handle it like other addon messages
+
 ### 1.3.0
 
 - Added /cc clear to clear the history of all chat windows at once (thanks to a user for the suggestion)

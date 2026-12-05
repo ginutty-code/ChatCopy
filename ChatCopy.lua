@@ -54,7 +54,7 @@ ChatCopyFrame:SetScript("OnEvent", function(self, event, loadedAddonName)
         CreateChatCopyWindow()
 
         -- Add chat command help
-        DEFAULT_CHAT_FRAME:AddMessage("|cFF00FF00Chat Copy Addon loaded. Use /cc to copy chat, /cc clear to clear all chat windows, /cc help for help.|r")
+        print("|cFF00FF00Chat Copy Addon loaded. Use /cc to copy chat, /cc clear to clear all chat windows, /cc help for help.|r")
     end
 end)
 
